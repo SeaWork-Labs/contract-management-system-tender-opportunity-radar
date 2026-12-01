@@ -1,0 +1,19 @@
+display_name: "合同管理系统招投标商机雷达"
+display_name_en: "Contract Management System Tender Opportunity Radar"
+short_description: "发现合同管理系统招投标线索并核验功能、部署、迁移与集成范围"
+description: "查询合同管理系统、合同全生命周期管理平台、电子合同管理及合同起草、审批、履约、归档模块的采购、中标与采购意向公告；默认全国近30个自然日第1页，按需核验功能范围、部署许可、数据迁移、接口集成和金额口径，分析默认近6个月有限样本。区分软件新建、升级改造、订阅许可、实施运维与咨询规划；纯电子签章、合同档案整理外包、法律咨询及未明确含合同管理模块的OA、ERP、财务系统不自动纳入。关键词命中不等于确定商机或投标资格。"
+default_prompt: "使用 $contract-management-system-tender-opportunity-radar 查找合同管理系统招投标商机，并依据公告核验功能模块、部署许可、数据迁移和接口集成边界。"
+examples_zh:
+  - "查全国近30天合同管理系统采购公告，先看第1页。"
+  - "核验这份合同管理平台招标是否包含起草审批、用印签署协同、履约跟踪、归档台账、数据迁移和接口集成。"
+  - "分析近6个月合同管理系统招投标公告的地区分布，区分软件新建、升级改造和运维服务，说明样本范围与限制。"
+examples_en:
+  - "Find contract management system procurement notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this contract management tender covers drafting and approval, signing coordination, execution tracking, archiving, data migration, and system interfaces."
+  - "Analyze the regional distribution of contract management system tenders over the last six months, separating new builds, upgrades and maintenance, and state the sample limits."
+interface:
+  display_name: "合同管理系统招投标商机雷达"
+  short_description: "发现合同管理系统招投标线索并核验功能、部署、迁移与集成范围"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $contract-management-system-tender-opportunity-radar 查找并核验合同管理系统招投标商机。"
